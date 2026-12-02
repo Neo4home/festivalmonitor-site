@@ -3,44 +3,114 @@
   "changed": [
     {
       "after": {
-        "artists": [
-          "Heaven Shall Burn"
-        ],
-        "day": "Thursday",
-        "day_id": 35,
-        "end": 1785423600,
-        "id": 2819,
+        "artists": [],
+        "day": "Sunday",
+        "day_id": 31,
+        "end": 1785064800,
+        "id": 2792,
         "stage": "LGH Clubstage",
         "stage_id": 21,
-        "start": 1785420000,
+        "start": 1785063600,
         "type": "Concert"
       },
       "before": {
-        "artists": [],
-        "day": "Thursday",
-        "day_id": 35,
-        "end": 1785423600,
-        "id": 2819,
+        "artists": [
+          "Wacken Firefighters"
+        ],
+        "day": "Sunday",
+        "day_id": 31,
+        "end": 1785064800,
+        "id": 2792,
         "stage": "LGH Clubstage",
         "stage_id": 21,
-        "start": 1785420000,
+        "start": 1785063600,
         "type": "Concert"
       },
       "fields": {
         "artists": {
-          "new": [
-            "Heaven Shall Burn"
-          ],
-          "old": []
+          "new": [],
+          "old": [
+            "Wacken Firefighters"
+          ]
         }
       },
-      "id": 2819
+      "id": 2792
+    },
+    {
+      "after": {
+        "artists": [],
+        "day": "Wednesday",
+        "day_id": 34,
+        "end": 1785321900,
+        "id": 2634,
+        "stage": "Wackinger Stage",
+        "stage_id": 10,
+        "start": 1785319200,
+        "type": "Concert"
+      },
+      "before": {
+        "artists": [
+          "Wacken Firefighters"
+        ],
+        "day": "Wednesday",
+        "day_id": 34,
+        "end": 1785321900,
+        "id": 2634,
+        "stage": "Wackinger Stage",
+        "stage_id": 10,
+        "start": 1785319200,
+        "type": "Concert"
+      },
+      "fields": {
+        "artists": {
+          "new": [],
+          "old": [
+            "Wacken Firefighters"
+          ]
+        }
+      },
+      "id": 2634
+    },
+    {
+      "after": {
+        "artists": [],
+        "day": "Saturday",
+        "day_id": 37,
+        "end": 1785581100,
+        "id": 2775,
+        "stage": "Wackinger Stage",
+        "stage_id": 10,
+        "start": 1785578400,
+        "type": "Concert"
+      },
+      "before": {
+        "artists": [
+          "Wacken Firefighters"
+        ],
+        "day": "Saturday",
+        "day_id": 37,
+        "end": 1785581100,
+        "id": 2775,
+        "stage": "Wackinger Stage",
+        "stage_id": 10,
+        "start": 1785578400,
+        "type": "Concert"
+      },
+      "fields": {
+        "artists": {
+          "new": [],
+          "old": [
+            "Wacken Firefighters"
+          ]
+        }
+      },
+      "id": 2775
     }
   ],
   "removed": [],
   "summary": {
     "added": 0,
-    "changed": 1,
+    "changed": 3,
     "removed": 0
   }
 }

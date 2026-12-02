@@ -1,8 +1,6 @@
 [
   {
-    "artists": [
-      "Wacken Firefighters"
-    ],
+    "artists": [],
     "day": "Sunday",
     "day_id": 31,
     "end": 1785064800,
@@ -969,9 +967,7 @@
     "type": "Concert"
   },
   {
-    "artists": [
-      "Wacken Firefighters"
-    ],
+    "artists": [],
     "day": "Wednesday",
     "day_id": 34,
     "end": 1785321900,
@@ -5586,9 +5582,7 @@
     "type": "Concert"
   },
   {
-    "artists": [
-      "Wacken Firefighters"
-    ],
+    "artists": [],
     "day": "Saturday",
     "day_id": 37,
     "end": 1785581100,
