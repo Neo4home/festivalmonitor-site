@@ -1,12 +1,12 @@
 {
   "event_count": 364,
-  "generated_at": "2026-12-08T03:22:50.821229+00:00",
-  "generated_label": "08.12.2026 04:22",
+  "generated_at": "2026-12-08T03:44:15.344550+00:00",
+  "generated_label": "08.12.2026 04:44",
   "hash": "08d1003af36b8abe5fa7f307e476cd40ae84c66c3927f8a611c8942439669c0e",
   "last_change_detected_at": "2026-12-02T16:28:24.352102+00:00",
   "last_change_detected_label": "02.12.2026 17:28",
-  "last_checked_at": "2026-12-08T03:22:50.806296+00:00",
-  "last_checked_label": "08.12.2026 04:22",
+  "last_checked_at": "2026-12-08T03:44:15.330209+00:00",
+  "last_checked_label": "08.12.2026 04:44",
   "source_last_modified": "Sun, 06 Dec 2026 09:49:45 GMT",
   "source_last_modified_label": "06.12.2026 10:49",
   "timezone": "Europe/Berlin"
